@@ -1,8 +1,8 @@
 # Predicting Bad Reviews at Olist (Brazilian E-Commerce)
 
-B141 Data Mining
-Name: Muhammad Ahsan Tahir
-Roll no : GH1050837
+- B141 Data Mining
+- Name: Muhammad Ahsan Tahir
+- Roll no : GH1050837
 
 In this project i used data mining on around 100,000 orders from Olist, a brazilian online shop, to find out which orders get a bad review (1 or 2 stars) and why.
 
@@ -36,12 +36,6 @@ started with 98,673 merged orders and ended with 95,823 after keeping only deliv
 - k-means found 4 groups, the "slow and late" group is only 9% of orders but has 47% bad reviews
 
 
-## Charts
-![Review scores](charts/review_scores.png)
-![Late vs bad reviews](charts/late_vs_bad_reviews.png)
-![Days late](charts/days_late_bad_rate.png)
-![Feature importance](charts/feature_importance.png)
-![Groups](charts/cluster_bad_rate.png)
 
 
 ## How to run
